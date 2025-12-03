@@ -1,6 +1,6 @@
 <?php
 // Text
-$_['text_refine']       = 'Refine Search';
+$_['text_refine']       = 'Patikslinta paieška';
 $_['text_product']      = 'Prekės';
 $_['text_error']        = 'Kategorija nerasta!';
 $_['text_empty']        = 'Šioje kategorijoje prekių nėra.';
